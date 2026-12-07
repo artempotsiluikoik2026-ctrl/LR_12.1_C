@@ -1,3 +1,5 @@
+//BinFile.h
+
 #pragma once
 
 void CreateBIN(char* fname);                  // створення файлу символів з введених рядків
