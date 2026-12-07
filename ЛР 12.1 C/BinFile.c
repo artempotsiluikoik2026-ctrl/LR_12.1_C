@@ -1,3 +1,5 @@
+//BinFile.c
+
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
 #include "BinFile.h"

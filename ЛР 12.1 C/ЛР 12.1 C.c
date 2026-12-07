@@ -1,6 +1,9 @@
-﻿#define _CRT_SECURE_NO_WARNINGS
+﻿//ЛР 12.1 C
+
+#define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
 #include "BinFile.h"
+
 
 int main()
 {
